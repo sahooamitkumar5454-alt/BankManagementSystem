@@ -23,4 +23,4 @@ CREATE TABLE accounts (
     account_no INT PRIMARY KEY AUTO_INCREMENT,
     name VARCHAR(50),
     balance DOUBLE
-);
+); 
